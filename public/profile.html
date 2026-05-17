@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>NerveLink - Configurações do Avatar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loading-indicator"></div>
+    <header>
+        <div class="logo">NERVE<span>LINK</span></div>
+        <nav id="nav-links"></nav>
+    </header>
+
+    <main class="container" style="max-width: 600px;">
+        <section class="hud-panel">
+            <h3 style="margin-bottom: 20px; letter-spacing: 1px;">MODIFICAR COMPONENTES DO AVATAR</h3>
+            <form id="profile-edit-form">
+                <div class="input-group">
+                    <label>Nickname de Exibição</label>
+                    <input type="text" id="edit-nickname" required>
+                </div>
+                
+                <div class="input-group">
+                    <label>Foto de Perfil (PFP)</label>
+                    <div class="file-upload-wrapper">
+                        <label class="file-upload-btn" id="avatar-label">Carregar PFP do Computador</label>
+                        <input type="file" id="edit-avatar" accept="image/*">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Banner do Perfil</label>
+                    <div class="file-upload-wrapper">
+                        <label class="file-upload-btn" id="banner-label">Carregar Banner do Computador</label>
+                        <input type="file" id="edit-banner" accept="image/*">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Diretriz de Bio (Frase de Perfil)</label>
+                    <textarea id="edit-bio"></textarea>
+                </div>
+                <div class="input-group">
+                    <label>Status Operacional</label>
+                    <input type="text" id="edit-status">
+                </div>
+                
+                <div class="input-group" id="admin-level-group" style="display:none;">
+                    <label>Sobrescrever Level (Privilégio Root)</label>
+                    <input type="number" id="edit-level">
+                </div>
+                <button type="submit" style="margin-top:10px;">Gravar Alterações</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            setupProfileForm();
+        });
+    </script>
+</body>
+</html>

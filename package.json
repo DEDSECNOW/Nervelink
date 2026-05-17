@@ -1,0 +1,15 @@
+{
+  "name": "nervelink",
+  "version": "1.0.0",
+  "description": "Rede social futurista inspirada em MMOs e Sword Art Online.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "express": "^4.22.2",
+    "express-session": "^1.19.0",
+    "sqlite3": "^5.1.7"
+  }
+}

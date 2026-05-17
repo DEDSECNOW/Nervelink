@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>NerveLink - Canal de Transmissão</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loading-indicator"></div>
+    <header>
+        <div class="logo">NERVE<span>LINK</span></div>
+        <nav id="nav-links"></nav>
+    </header>
+
+    <main class="container profile-grid">
+        <section class="hud-panel" style="height: fit-content;">
+            <h3>CRIAR TRANSMISSÃO</h3>
+            <p style="font-size:11px; color:var(--text-muted); margin-bottom:15px;">Envie atualizações de texto, capturas de tela ou relatórios em vídeo para a rede.</p>
+            <form id="post-form">
+                <div class="input-group">
+                    <textarea id="post-content" placeholder="O que você está computando agora?..." required style="height:120px;"></textarea>
+                </div>
+                <div class="file-upload-wrapper">
+                    <label class="file-upload-btn" id="post-media-label">📁 Anexar Imagem / Vídeo</label>
+                    <input type="file" id="post-media" accept="image/*,video/*">
+                </div>
+                <button type="submit" style="width: 100%; margin-top: 5px;">Transmitir Sinal</button>
+            </form>
+        </section>
+
+        <section class="hud-panel">
+            <h3>FEED GLOBAL</h3>
+            <p style="font-size:11px; color:var(--text-muted); margin-bottom:15px;">Dados em tempo real transmitidos pelos avatares conectados.</p>
+            <div id="feed-container"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => { loadFeedPage(); });
+    </script>
+</body>
+</html>

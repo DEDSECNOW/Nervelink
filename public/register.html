@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>NerveLink - Inicializar Registro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loading-indicator"></div>
+    <div class="auth-wrapper">
+        <div class="hud-panel auth-box">
+            <div class="logo" style="text-align:center; margin-bottom:30px;">NERVE<span>LINK</span></div>
+            <h3 style="margin-bottom:15px; font-weight:300; text-align:center;">Criar Identidade Digital</h3>
+            <form id="register-form">
+                <div class="input-group">
+                    <label>Username único</label>
+                    <input type="text" id="username" required autocomplete="off">
+                </div>
+                <div class="input-group">
+                    <label>Chave Criptográfica (Senha)</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit">Criar Conta</button>
+            </form>
+            <p style="text-align:center; margin-top:20px; font-size:12px; color: var(--text-muted);">
+                Já possui registro? <a href="login.html" style="color: var(--neon-red);">Autenticar</a>
+            </p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

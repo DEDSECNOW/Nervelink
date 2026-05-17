@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>NerveLink - Rede de Links</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="loading-indicator"></div>
+    <header>
+        <div class="logo">NERVE<span>LINK</span></div>
+        <nav id="nav-links"></nav>
+    </header>
+
+    <main class="container social-grid">
+        <div>
+            <section class="hud-panel">
+                <h3>MEUS LINKS (AMIGOS)</h3>
+                <div id="friends-list-container" style="margin-top:15px;"></div>
+            </section>
+
+            <section class="hud-panel">
+                <h3 id="panel-title">DIRETÓRIO DE JOGADORES</h3>
+                <p style="font-size:11px; color:var(--text-muted); margin-bottom:10px;">Inspecione o perfil para enviar solicitações de amizade ou abrir canais.</p>
+                <div id="users-list-container"></div>
+            </section>
+        </div>
+
+        <section class="hud-panel" id="dm-panel" style="display:none; height: fit-content;">
+            <h3 id="dm-title">SINAL PRIVADO</h3>
+            <div class="chat-window">
+                <div class="chat-messages" id="chat-messages-container"></div>
+                <form id="chat-form" class="chat-input-area">
+                    <input type="text" id="chat-input-msg" placeholder="Enviar mensagem criptografada..." autocomplete="off" required>
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" id="profile-modal">
+        <div class="hud-panel modal-content">
+            <span class="close-modal" id="close-modal-btn">&times;</span>
+            <div class="banner-container">
+                <img id="modal-banner" src="" class="banner-img">
+                <div class="avatar-container">
+                    <img id="modal-avatar" src="" class="avatar-img">
+                </div>
+            </div>
+            <div class="profile-card-header">
+                <h2 id="modal-nickname">---</h2>
+                <p id="modal-status" style="font-size:12px; color: #00ff66; margin-top:4px;"></p>
+                <p id="modal-bio" style="color: var(--text-muted); margin-top:8px; font-size:13px;"></p>
+                <p id="modal-level" style="font-size:13px; font-weight:bold; color:var(--neon-red); margin-top:10px;"></p>
+            </div>
+            <div style="margin-top:20px; display:flex; gap:10px;">
+                <button id="modal-add-friend-btn" style="flex:1;">Firmar Link</button>
+                <button id="modal-dm-btn" style="flex:1; background:#333;">Abrir Terminal DM</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => { loadFriendsPage(); });
+    </script>
+</body>
+</html>
